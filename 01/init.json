@@ -1,0 +1,205 @@
+{
+    "title":"My travel agency web page",
+    "icons":"Font awesome",
+    "animation":"AOS lib",
+    "page":{
+        "sections":[
+        {
+            "navbar":{
+                "itmes":[
+                    {
+                        "type":"link",
+                        "text":"Home"
+                    },
+                    {
+                        "type":"link",
+                        "text":"About us"
+                    },
+                    {
+                        "type":"link",
+                        "text":"Services"
+                    },
+                    {
+                        "type":"span",
+                        "items":[
+                            {
+                                "icon":"Phone",
+                                "text":"+252617546291"
+                            },
+                            {
+                                "icon":"Email",
+                                "text":"myagn@test.com"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        
+        {
+            "slider":{
+                "itmes":[
+                {
+                    "type":"image",
+                    "src":"imgs/01.jpeg",
+                    "text":{
+                        "data":"My travel agency",
+                        "align":"center",
+                        "weight":"bold"
+                    }
+                },
+                {
+                    "type":"image",
+                    "src":"imgs/02.webp",
+                    "text":{
+                        "data":"My travel agency2",
+                        "align":"center",
+                        "weight":"bold"
+                    }
+                },
+                {
+                    "type":"image",
+                    "src":"imgs/03.jpg",
+                    "text":{
+                        "data":"My travel agency3",
+                        "align":"center",
+                        "weight":"bold"
+                    }
+                }
+            ]
+            }
+        },
+
+        {
+            "about":{
+                "items":[
+                    {
+                        "type":"text",
+                        "align":"left",
+                        "anim":"fade-left",
+                        "data":"LoremIt is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English. Many desktop publishing packages and web page editors now use Lorem Ipsum as their default model text, and a search for 'lorem ipsum' will uncover many web sites still in their infancy. Various versions have evolved over the years, sometimes by accident, sometimes on purpose (injected humour and the like."
+                    },{
+                        "type":"image",
+                        "align":"right",
+                        "anim":"fade-right",
+                        "src":"imgs/04.webp"
+                    }
+                ]
+            }
+        },
+        {
+            "services":{
+                "text":"Our services",
+                "anim":"fade-down",
+                "itmes":[
+                    {
+                        "type":"card",
+                        "title":"Passport applications",
+                        "icon":"passport"
+                    },
+                    {
+                        "type":"card",
+                        "title":"Visa documents",
+                        "icon":"document"
+                    },
+                    {
+                        "type":"card",
+                        "title":"Flight booking",
+                        "icon":"airplane"
+                    },
+                    {
+                        "type":"card",
+                        "title":"Local trips",
+                        "icon":"bus"
+                    },
+                    {
+                        "type":"card",
+                        "title":"Cargo and shipping",
+                        "icon":"package"
+                    }
+                ]
+            }
+        },
+        {
+            "customers":{
+                "text":"What our customers say",
+                "anim":"fade-up",
+                "items":[
+                    {
+                        "type":"card",
+                        "photo":{
+                            "src":"imgs/p/01.jpg",
+                            "shape":"circle"
+                        },
+                        "text":"Someone1"
+                    },
+                    {
+                        "type":"card",
+                        "photo":{
+                            "src":"imgs/p/02.jpg",
+                            "shape":"circle"
+                        },
+                        "text":"Someone2"
+                    },
+                    {
+                        "type":"card",
+                        "photo":{
+                            "src":"imgs/p/03.jpg",
+                            "shape":"circle"
+                        },
+                        "text":"Someone3"
+                    }
+                ]
+            }
+        },
+        {
+            "footer":[
+                {
+                    "type":"text",
+                    "align":"left",
+                    "data":"LoremIt is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English."
+                },
+                {
+                    "type":"list",
+                    "align":"center",
+                    "itmes":[
+                        {
+                            "type":"link",
+                            "text":"Home"
+                        },
+                        {
+                            "type":"link",
+                            "text":"About us"
+                        },
+                        {
+                            "type":"link",
+                            "text":"Services"
+                        }
+                    ]
+                },
+                {
+                    "type":"text",
+                    "align":"right",
+                    "items":[
+                        {
+                            "icon":"Phone",
+                            "text":"+252617546291"
+                        },
+                        {
+                            "icon":"Email",
+                            "text":"myagn@test.com"
+                        }
+                    ]
+                }
+            ],
+            "copyright":{
+                "type":"text",
+                "align":"center",
+                "data":"All copyrights reserved © 2026"
+            }
+        }
+
+
+    ]
+    }
+}
